@@ -1,0 +1,29 @@
+{
+  "item": {
+    "id": "game.alex.doomhangar",
+    "restype": "quick_app",
+    "name": "Ангар",
+    "description": "Пройди пять карт, меняй оружие и собирай припасы. Для игры поверни браслет горизонтально. Лицензия графики Freedoom включена в RPK.\n\nFight through five maps, switch weapons, and collect supplies. Rotate the band to play. Freedoom artwork license is included in the RPK.",
+    "preview": [
+      "preview-1.png",
+      "preview-2.png"
+    ],
+    "icon": "icon.png",
+    "cover": "cover.png",
+    "author": [
+      {
+        "name": "alexdevep",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "0.5.1",
+      "versionCode": 6,
+      "file_name": "Hangar-0.5.1.rpk"
+    }
+  },
+  "ext": {}
+}
